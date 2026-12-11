@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>flag · bl4ck74rs3c</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="/" aria-label="blacktarsec home"><img src="/img/logo.svg" width="30" height="30" alt=""></a>
+</header>
+
+<main>
+  <h1 class="page">you found it.</h1>
+  <div class="term">
+    <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span>guest@blacktarsec: /flag</span></div>
+<pre><span class="ps1">$</span> cat robots.txt | grep Disallow
+Disallow: /flag/
+<span class="ps1">$</span> cat flag.txt
+flag{r0b0ts_txt_1s_n0t_s3cur1ty}
+<span class="ps1">$</span> <span class="cursor"></span></pre>
+  </div>
+  <p class="muted" style="margin-top:20px">Lesson: robots.txt hides nothing, it just tells everyone where to look. There are more eggs on this site.</p>
+  <p class="muted" lang="it">Lezione: robots.txt non nasconde niente, dice solo a tutti dove guardare. Nel sito ci sono altri easter egg.</p>
+</main>
+
+<footer>© 2026 bl4ck74rs3c</footer>
+<script src="/egg.js" defer></script>
+</body>
+</html>

@@ -153,3 +153,9 @@ footer { padding-top: 20px; padding-bottom: 28px; border-top: 1px solid var(--li
 }
 
 .lang { padding: 0 6px; border: 1px solid var(--line); border-radius: 4px; font-size: 12px; }
+
+/* easter eggs */
+.egg { position: fixed; inset: 0; z-index: 10; display: grid; place-content: center; padding: 20px; background: rgba(10, 11, 10, .92); cursor: pointer; }
+.egg pre { margin: 0 0 12px; padding: 20px 24px; border: 1px solid var(--accent); border-radius: 10px; background: #0e100e; font: 14px/1.8 var(--mono); color: var(--accent); white-space: pre-wrap; }
+.egg p { text-align: center; font: 12px var(--mono); }
+.avatar { cursor: pointer; }
